@@ -1,1 +1,1 @@
-Welcome to the pl-toolbox wiki!
+Welcome to the PLT wiki! Search the sidebar to find information about how to use the tool and how to contribute with your own algorithms.
