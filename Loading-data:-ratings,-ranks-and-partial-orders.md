@@ -19,3 +19,9 @@ A dataset to build a preference model needs to contain two elements: a set of ob
 ##Pairwise preferences or ranked subset: partial order
 * When the available order among objects is partial (i.e. only the relation between some pairs of objects is known) this information should be included in a separate **_order_** file. 
 * Each line of the order file contains a list of object IDs, sorted from higher to lower level of preference. Note that when the object file does not contain object IDs, the line number is used as ID (starting at 0 and excluding the optional labels line).
+
+##Example datasets
+* Maze-Ball: http://hectorpmartinez.com/MB/Affective_Camera_Control/Datasets.html 
+* Sushi: http://www.kamishima.net/sushi/ 
+* Synthetic datasets: http://www.hectorpmartinez.com/MB/Affective_Camera_Control/synthetic_data.zip 
+
