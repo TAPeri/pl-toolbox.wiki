@@ -2,8 +2,7 @@
 A dataset to build a preference model needs to contain two elements: a set of objects and the relation or order among them.
 
 ##Objects
-
-* In PLT, all objects have to be represented by the same list of features or attributes and be placed on the **_object_** file. 
+* In PLT, all objects have to be represented by the same list of features or attributes and be placed in the **_object_** file. 
 * Each line of the file contains the features of one object separated
  by a single character (comma by default).
  
@@ -12,6 +11,7 @@ A dataset to build a preference model needs to contain two elements: a set of ob
 * Features that contain only numbers in integer (e.g. 1), floating point (e.g. 0.01) or scientific (e.g 1e-10) format are interpreted as numeric.
 * Features with at least one value that is not numeric will be treated as nominal.
 * The preprocessing tab can be later used to transform numeric features into nominal if needed.
+
 ##Ranks and ratings: total order
 * When the available order among objects is total (i.e. the relation between any pair of objects is known) and given as a numeric value assigned to each object, this value can be included as the last feature in the object file. 
 * Only numeric values in integer (e.g. 1), floating point (e.g. 0.01) or scientific (e.g 1e-10) format are permitted. 
